@@ -1,0 +1,10 @@
+metric,value
+city_highest_avg_pm2_5,Delhi
+city_highest_avg_pm2_5_value,150.68554913294795
+city_highest_avg_severity,Delhi
+city_highest_avg_severity_value,5898.1595375722545
+pct_high_risk_hours,100.0
+pct_moderate_risk_hours,0.0
+pct_low_risk_hours,0.0
+worst_aqi_hour_of_day,18
+worst_aqi_hour_avg_pm2_5,112.01621621621622

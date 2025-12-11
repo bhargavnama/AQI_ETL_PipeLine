@@ -1,0 +1,6 @@
+city,risk_flag,count,pct
+Bengaluru,High Risk,327,100.0
+Delhi,High Risk,346,100.0
+Hyderabad,High Risk,109,100.0
+Kolkata,High Risk,109,100.0
+Mumbai,High Risk,109,100.0
